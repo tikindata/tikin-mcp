@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "tikin": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "mcp-remote",
+        "https://console.tikin.net/mcp",
+        "--header",
+        "Authorization: Bearer <YOUR_TIKIN_API_KEY>"
+      ]
+    }
+  }
+}
