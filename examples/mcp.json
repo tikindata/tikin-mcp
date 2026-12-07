@@ -1,0 +1,18 @@
+{
+  "mcpServers": {
+    "tikin": {
+      "type": "streamable-http",
+      "url": "https://console.tikin.net/mcp",
+      "headers": {
+        "Authorization": "Bearer <YOUR_TIKIN_API_KEY>"
+      }
+    },
+    "tikin_scoped_example": {
+      "type": "streamable-http",
+      "url": "https://console.tikin.net/mcp?platforms=tiktok,instagram,youtube",
+      "headers": {
+        "Authorization": "Bearer <YOUR_TIKIN_API_KEY>"
+      }
+    }
+  }
+}
