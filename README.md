@@ -5,6 +5,7 @@ Connect **Claude Code**, **Cursor**, **OpenAI Codex CLI**, **Claude Desktop**, a
 No local server setup is required—this repository provides official client configuration templates, MCP Registry descriptors (`server.json` / `glama.json`), and a complete platform reference pointing to `https://console.tikin.net/mcp`.
 
 - **MCP Endpoint**: `https://console.tikin.net/mcp` *(optional platform scope: `?platforms=tiktok,instagram,xiaohongshu`)*
+- **Official MCP Registry ID**: `io.github.tikindata/tikin-mcp`
 - **Authentication**: HTTP header `Authorization: Bearer <YOUR_TIKIN_API_KEY>` *(URL query keys are rejected with HTTP 400)*
 - **Billing**: Pay-as-you-go from `$0.001`/call, no subscription, `$0` charge on HTTP 400 / 429 / 5xx errors
 - **Get an API Key**: [Tikin Console API Keys](https://console.tikin.net/keys)
